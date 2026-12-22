@@ -2,7 +2,7 @@
 
 **Two-way live bridge between Autodesk 3ds Max (2024–2027) and Blender (4.2 LTS – 5.3+) over Alembic & USD.**
 
-- **Download:** Available on **[Gumroad ($5)](https://pkrisppy.gumroad.com/l/qnyfbd)** (includes Blender Extension `.zip`, 3ds Max Module `.zip`, PDF User Manual, Workflow Cheat Sheet, Overview Slide Deck, and 5-Page Comic).
+- **Download:** Available on **[Gumroad ($5)](https://pkrisppy.gumroad.com/l/qnyfbd)** (includes Blender Extension `.zip`, 3ds Max Module `.zip`, PDF User Manual, Workflow Cheat Sheet, and Overview Slide Deck).
 - *Showcase release note only — no binary `.zip` assets are attached on GitHub.*
 
 ### Highlights

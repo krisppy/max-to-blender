@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/3ds%20Max-2024%E2%80%932027-40b6e0?style=for-the-badge" alt="3ds Max 2024-2027">
 </p>
 
-> **Showcase Repository:** This repository hosts documentation previews, screenshots, release notes, and issue tracking for **Max to Blender**. The installable **Blender Extension**, **3ds Max Module**, **PDF User Manual**, **Workflow Cheat Sheet**, **Slide Deck**, and **5-Page Comic** are available exclusively on **[Gumroad ($5)](https://pkrisppy.gumroad.com/l/qnyfbd)**.
+> **Showcase Repository:** This repository hosts documentation previews, screenshots, release notes, and issue tracking for **Max to Blender**. The installable **Blender Extension**, **3ds Max Module**, **PDF User Manual**, **Workflow Cheat Sheet**, and **Slide Deck** are available exclusively on **[Gumroad ($5)](https://pkrisppy.gumroad.com/l/qnyfbd)**.
 
 ---
 
@@ -80,7 +80,6 @@
 - `Max_to_Blender_v1.0.0_User_Manual.pdf` — Branded PDF User Manual
 - `3D_Software_Bridge_Cheat_Sheet.png` — 1-Page Quick-Start Cheat Sheet
 - `Max_to_Blender_Live_Bridge.pdf` — Illustrated Overview Slide Deck
-- `The_Two-Way_3D_Bridge.pdf` — 5-Page Launch Comic
 
 ---
 
